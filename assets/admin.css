@@ -1,0 +1,114 @@
+/* Colors follow the WordPress admin palette (notice and badge colors of core screens). */
+
+/* Badges: the level is always written out, so color is never the only cue. */
+.monomi-badge {
+	display: inline-block;
+	padding: 0 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+	font-size: 12px;
+	line-height: 20px;
+	font-weight: 600;
+	background: #f6f7f7;
+	color: #1d2327;
+	white-space: nowrap;
+}
+.monomi-level-low { background: #edfaef; border-color: #68de7c; color: #005c12; }
+.monomi-level-medium { background: #fcf9e8; border-color: #f0c33c; color: #614200; }
+.monomi-level-high { background: #fcf0f1; border-color: #f86368; color: #8a2424; }
+.monomi-level-blocker { background: #d63638; border-color: #d63638; color: #fff; }
+.monomi-urgent { background: #f0f6fc; border-color: #72aee6; color: #0a4b78; }
+.monomi-inline { margin-left: 4px; }
+.monomi-note { color: #50575e; }
+.monomi-collecting { color: #646970; font-style: italic; }
+/* Updates screen: next to core's "Update Plugins" button. The bar is only as wide as its buttons,
+   so they grow only once they wrap, and wrapped buttons share both edges (change width and flex together). */
+.monomi-update-core-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; width: fit-content; max-width: 100%; }
+.monomi-update-core-bar > .button { flex: 1 1 auto; }
+/* Out of the flow while empty (no trailing gap), but kept in the accessibility tree for aria-live. */
+.monomi-update-core-bar > .monomi-progress:empty { position: absolute; }
+
+/* Updates tab. */
+.monomi-disclaimer { color: #50575e; margin: 12px 0; }
+.monomi-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 16px 0 8px; }
+.monomi-heading h2 { margin: 0; }
+.monomi-progress { color: #50575e; }
+
+.monomi-table { table-layout: fixed; }
+.monomi-table td { vertical-align: top; }
+.monomi-table .monomi-col-plugin { width: 22%; }
+.monomi-table .monomi-col-action { width: 18%; }
+.monomi-table .monomi-col-confidence { width: 5em; white-space: nowrap; }
+.monomi-table .monomi-col-actions { width: 9em; }
+.monomi-table tbody.monomi-plugin + tbody.monomi-plugin { border-top: 1px solid #dcdcde; }
+.monomi-table tbody.monomi-plugin > tr:first-child > td { padding-top: 12px; }
+.monomi-version { display: block; color: #50575e; }
+.monomi-col-risk .monomi-note,
+.monomi-col-risk .monomi-collecting { display: inline-block; margin-top: 4px; }
+.monomi-action { font-size: 14px; }
+
+/* Details. */
+.monomi-details-row > td { padding-top: 0; padding-bottom: 12px; }
+.monomi-details > summary { cursor: pointer; color: #2271b1; padding: 2px 0; width: max-content; max-width: 100%; }
+.monomi-details > summary:hover { color: #135e96; }
+.monomi-details > summary:focus { outline: 2px solid #2271b1; outline-offset: 2px; }
+.monomi-details-body { margin-top: 8px; padding: 12px; background: #f6f7f7; border: 1px solid #dcdcde; max-width: 1100px; }
+
+/* Score at a glance. */
+.monomi-overview { margin-bottom: 12px; }
+.monomi-score { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.monomi-score > div { background: #fff; border: 1px solid #dcdcde; padding: 6px 12px; min-width: 6em; }
+.monomi-score dt { color: #50575e; font-size: 12px; }
+.monomi-score dd { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.monomi-score dd.monomi-score-date { font-size: 13px; font-weight: 400; line-height: 25px; }
+.monomi-groups-title { margin: 8px 0 4px; font-weight: 600; }
+.monomi-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 6px; padding: 0; list-style: none; }
+.monomi-chips li { margin: 0; padding: 2px 8px; background: #fff; border: 1px solid #dcdcde; border-radius: 2px; }
+
+/* One card per kind of reason. */
+.monomi-section { background: #fff; border: 1px solid #dcdcde; padding: 0 16px 8px; margin: 0 0 12px; }
+.monomi-section:last-child { margin-bottom: 0; }
+.monomi-section h3 { font-size: 14px; margin: 0 -16px 8px; padding: 10px 16px; border-bottom: 1px solid #f0f0f1; }
+.monomi-section h4 { font-size: 13px; margin: 12px 0 4px; }
+.monomi-facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 8px 0; }
+.monomi-facts dt { color: #50575e; }
+.monomi-facts dd { margin: 0; }
+.monomi-signals { list-style: disc; margin: 4px 0 8px 20px; }
+.monomi-points { display: inline-block; min-width: 32px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.monomi-more { margin: 8px 0; }
+.monomi-more > summary { cursor: pointer; color: #2271b1; }
+.monomi-scroll { max-width: 100%; overflow-x: auto; margin: 8px 0; }
+.monomi-code code,
+.monomi-templates code,
+.monomi-signals code { overflow-wrap: anywhere; word-break: break-word; }
+.monomi-code { min-width: 640px; }
+.monomi-code th:nth-child(1) { width: 34%; }
+.monomi-code th:nth-child(2) { width: 16%; }
+.monomi-code th:nth-child(3) { width: 14%; }
+.monomi-code th:nth-child(4) { width: 22%; }
+.monomi-templates { margin: 8px 0 16px; min-width: 560px; }
+.monomi-templates td { vertical-align: top; }
+.monomi-template-outdated_after_update td:last-child,
+.monomi-template-already_outdated td:last-child { color: #8a2424; font-weight: 600; }
+.monomi-forum { margin-left: 1em; list-style: disc; }
+
+/* Settings tab. */
+.monomi-inline-fields { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 8px 0 0; }
+.monomi-inline-fields label:not(:first-child) { margin-left: 12px; }
+
+@media screen and (max-width: 782px) {
+	/* One plugin per block: the cells stack, and the action and confidence carry their own labels. */
+	.monomi-table,
+	.monomi-table > tbody,
+	.monomi-table > tbody > tr,
+	.monomi-table > tbody > tr > td { display: block; width: auto; }
+	.monomi-table > thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+	.monomi-table > tbody > tr > td.monomi-col-plugin,
+	.monomi-table > tbody > tr > td.monomi-col-action,
+	.monomi-table > tbody > tr > td.monomi-col-confidence,
+	.monomi-table > tbody > tr > td.monomi-col-actions { width: auto; padding-top: 4px; padding-bottom: 4px; }
+	.monomi-table > tbody > tr > td[data-label]::before { content: attr(data-label) ": "; font-weight: 400; color: #50575e; }
+	.monomi-details-body { padding: 8px; }
+	.monomi-facts { grid-template-columns: 1fr; gap: 0; }
+	.monomi-facts dd { margin-bottom: 6px; }
+}
